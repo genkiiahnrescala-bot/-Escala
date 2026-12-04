@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <nav>
+    <a class="brand" href="Activity 8 - Personal Webpage.html">Activity 8 - Personal Webpage</a>
+    <ul>
+      <li><a class="link" href="Activity 8 - Personal Webpage.html">Home</a></li>
+      <li><a class="link active" href="about.html">About me</a></li>
+      <li class="dropdown">
+        <a class="link" href="#">Gallery ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Photos.html">Photos</a></li>
+          <li><a href="Videos.html">Videos</a></li>
+        </ul>
+      </li>
+      <li><a class="link" href="Escala_personal_information_table.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="about">
+
+   
+    <section class="intro">
+      
+      <img id="me" src="Mepic.jpg" alt="Picture of me">
+      <div>
+        <h1>Hi, I'm Genki Iahn R,Escala</h1>
+        <p>I love my life and generally have a positive outlook on life.</p>
+      </div>
+    </section>
+
+     Favorite song 
+    <section>
+      <h2>My favorite song</h2>
+      <div class="">
+        <div>
+		   <div class="record"><img src="ohgilw.jpg" alt="Song cover"></div>
+          <h3>Oh Giliw - Adie</h3>
+          <p class="artist">Artist name</p>
+          <p>This song makes me feel like im in a peaceful road full of autumn and cherry trees, Adie is also one of my favorite artists aside from Aurthur nery and Daniel Caeser.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section>
+      <h2>My hobbies</h2>
+      <div class="hobbies">
+        <article class="hobby">
+          <h3>Basketball</h3>
+          <p>I love basketball as a general its my fathers sport then I got Influenced by it, but its more bigger for me it feels like a calling from the Gods because were ever I go i play, watch and think about the sport.</p>
+        </article>
+        <article class="hobby">
+          <h3>Travelling</h3>
+          <p>I love travelling, I want to go to different places here and other countries.</p>
+        </article>
+        <article class="hobby">
+          <h3>Gaming</h3>
+          <p>Like Basketball this hobby is my go to and very fun.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+     var me = document.getElementById('me');
+    me.onerror = function () {
+      me.onerror = null;
+      me.src = "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ffffff'/%3E%3Ccircle cx='100' cy='78' r='34' fill='%2389CFF0'/%3E%3Cpath d='M30 190 Q100 100 170 190Z' fill='%2389CFF0'/%3E%3C/svg%3E";
+    };
+  </script>
+  
+
+</body>
+</html>

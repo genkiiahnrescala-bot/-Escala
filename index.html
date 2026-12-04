@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>About me</title>
+
+  
+  <link rel="stylesheet" href="styles.css">
+
+
+  <style>
+    :root {
+      --baby-blue: #89CFF0;
+      --ink: #12324a;
+    }
+
+    body {
+      background-color: var(--baby-blue);
+      color: var(--ink);
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      min-height: 100vh;
+    }
+
+    main {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 700;
+    }
+
+    .hero {
+      width: min(400px, 100%);
+      height: min(400px, 100vw);
+      object-fit: cover;
+      border-radius: 50%;
+      animation: float 3.5s ease-in-out infinite;
+      filter: drop-shadow(0 18px 18px rgba(18, 50, 74, 0.25));
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50%      { transform: translateY(-24px) rotate(3deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+  <a class="brand" href="Activity 8 - Personal Webpage.html">My Website</a>
+  <ul>
+    <li><a class="link active" href="Activity 8 - Personal Webpage.html">Home</a></li>
+    <li><a class="link" href="about.html">About me</a></li>
+    <li class="dropdown">
+      <a class="link" href="#">Gallery ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="Projects.html">Projects</a></li>
+        <li><a href="Videos.html">Videos</a></li>
+        <li><a href="Photos.html">Photos</a></li>
+      </ul>
+    </li>
+    <li><a class="link contact-btn" href="Escala_personal_information_table.html">Contact</a></li>
+  </ul>
+</nav>
+
+  <main>
+    <h1>Welcome to my website</h1>
+    <img class="hero" alt="Portrait photo" src="suit.jpg">
+  </main>
+
+</body>
+</html>
